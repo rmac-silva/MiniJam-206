@@ -1,0 +1,272 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3639644138230971325
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2110333200789726667}
+  - component: {fileID: 5801873238549640774}
+  m_Layer: 0
+  m_Name: SoundManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2110333200789726667
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3639644138230971325}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 175.64325, y: 161.56862, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5801873238549640774
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3639644138230971325}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b050ae0e79fe734469e3fc4c0ad9d7cd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  sounds:
+  - name: PurchaseSound
+    clips:
+    - {fileID: 8300000, guid: 58f52730f63da944dabbde853b90c9b3, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: EquipSound
+    clips:
+    - {fileID: 8300000, guid: c2954a86d780f7c4d9a106ee33e75355, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: AnvilHit
+    clips:
+    - {fileID: 8300000, guid: 2585c53ecc899fd44b57baa2f1741fce, type: 3}
+    - {fileID: 8300000, guid: 29acad8fc99e4c44d94e7a88107c8ae4, type: 3}
+    - {fileID: 8300000, guid: 744025a3738acb04cb5abc78fd34e245, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: Chest
+    clips:
+    - {fileID: 8300000, guid: 979aea7abfe686746b41e2a321249a6b, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: Equip
+    clips:
+    - {fileID: 8300000, guid: c2954a86d780f7c4d9a106ee33e75355, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: FailureSFX
+    clips:
+    - {fileID: 8300000, guid: 2c9abefd840269f4f862d0e46df50233, type: 3}
+    volume: 0.8
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: SuccessSFX
+    clips:
+    - {fileID: 8300000, guid: 593ef9a13d58ad34b9792802997aa1f5, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 1
+    source: {fileID: 0}
+  - name: FleeSFX
+    clips:
+    - {fileID: 8300000, guid: b52a4f156d6f6274382eb68d68598bff, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: GoblinTakeDamage
+    clips:
+    - {fileID: 8300000, guid: 917e8e0bcb236e74f9807085cb4a4fe0, type: 3}
+    - {fileID: 8300000, guid: 74974fd9befe66142b770e4376629899, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: HorseAttack
+    clips:
+    - {fileID: 8300000, guid: 0810888d2bfa5f84e81df4bb6c3aa685, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: HorseDamaged
+    clips:
+    - {fileID: 8300000, guid: d5d2d0d496f81a1449726ef39cddc345, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: MainMenuMusic
+    clips:
+    - {fileID: 8300000, guid: 146adc7b2cb75624c91ced35d5bb11e7, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: PlayerTakeDamage
+    clips:
+    - {fileID: 8300000, guid: 38efa2b609eca4546b4f183151b47de3, type: 3}
+    - {fileID: 8300000, guid: 2f2c3d887126e7e4b871ee9b411116da, type: 3}
+    volume: 0.785
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: Shopkeeper
+    clips:
+    - {fileID: 8300000, guid: 8284e57324d14a642b476fe5ebabe3f1, type: 3}
+    volume: 0.8
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: SkeletonAttack
+    clips:
+    - {fileID: 8300000, guid: 50f421944940fd54fb0889626b56da0b, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: SkeletonTakeDamage
+    clips:
+    - {fileID: 8300000, guid: 2a37a856621ae1d4a9134db1d3b31fe8, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: SlimeAttack
+    clips:
+    - {fileID: 8300000, guid: c506c38ed2247564189f4469cd5f9e29, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: SlimeTakeDamage
+    clips:
+    - {fileID: 8300000, guid: 941e2bbf6a262324cae772a9f6fca048, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: SquidAttack
+    clips:
+    - {fileID: 8300000, guid: 5e01ef4824615b3499e28880e41b62aa, type: 3}
+    volume: 0.74
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: SquidTakeDamage
+    clips:
+    - {fileID: 8300000, guid: 5fe5f2c41a47cb94981e04b9a19a9e3a, type: 3}
+    volume: 0.74
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: Walk
+    clips:
+    - {fileID: 8300000, guid: ad5e6e7d4c00e164dacb6a52b2b342ca, type: 3}
+    - {fileID: 8300000, guid: 86616cc01348bfd4cbf445d90a17e18c, type: 3}
+    - {fileID: 8300000, guid: 6597ff664700cb349987ab31bbe2c996, type: 3}
+    - {fileID: 8300000, guid: d29bd302e0b3e084695b84f8fc9e1e0c, type: 3}
+    - {fileID: 8300000, guid: c92b9fc9b8108e34cb073b11b55b8876, type: 3}
+    volume: 0.35
+    pitchMin: 1
+    pitchMax: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: MainMenuMusic
+    clips:
+    - {fileID: 8300000, guid: 146adc7b2cb75624c91ced35d5bb11e7, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 1
+    source: {fileID: 0}
+  - name: ExplorationMusic
+    clips:
+    - {fileID: 8300000, guid: b71803e49ce04f941b10cb5b63090cc1, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 1
+    source: {fileID: 0}
+  - name: OgreAttack
+    clips:
+    - {fileID: 8300000, guid: d710f051c75e83948882f48c9ebb32a7, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 1
+    source: {fileID: 0}
+  - name: OgreTakeDamage
+    clips:
+    - {fileID: 8300000, guid: 1e2b48183bb12cf4f9050e19b32a53ea, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 1
+    source: {fileID: 0}
+  - name: GoblinAttack
+    clips:
+    - {fileID: 8300000, guid: d2ec10e41d302df428455bef7cb73ac9, type: 3}
+    - {fileID: 8300000, guid: f9ca93acd243c874e9985d5ee97fa1bc, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 1
+    source: {fileID: 0}
+  - name: Fanfare
+    clips:
+    - {fileID: 8300000, guid: 0467523f52b181a4bb9db3b9c688a82a, type: 3}
+    volume: 0.5
+    pitchMin: 1
+    pitchMax: 1
+    loop: 1
+    source: {fileID: 0}

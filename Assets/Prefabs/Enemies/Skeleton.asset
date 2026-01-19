@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a51be83261ca9d419786f183ef72aab, type: 3}
+  m_Name: Skeleton
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyInfo
+  enemySpriteMap: {fileID: 21300000, guid: 00bd1b73b580a7340b1a814cf9ec4872, type: 3}
+  enemySpriteCloseup: {fileID: 3269586127835723111, guid: e416329aefcdfad46b71ea72a38a9abd, type: 3}
+  enemyName: Skeleton
+  maxHealth: 60
+  attackDamage: 15
+  experiencePoints: 100
+  goldReward: 5

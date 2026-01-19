@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54770034b12723547845b0bd51749527, type: 3}
+  m_Name: Fake Muscle T-shirt
+  m_EditorClassIdentifier: Assembly-CSharp::ItemBase
+  itemName: Fake Muscle T-shirt
+  ItemIcon: {fileID: 8884765025890210731, guid: 6bf0310c6428cbc4f96e4be97233c6cd, type: 3}
+  itemSlot: 1
+  itemRarity: 2
+  attributeModifications:
+  - attributeType: 2
+    modificationType: 1
+    value: 50
+  itemAbilities: []
+  LegendaryAbility:
+    abilityVisualName: 
+    abilityDescription: 
+    abilityCooldown: 0
+    turnUsed: -1
+    APCost: 0
+    abilityType: 0

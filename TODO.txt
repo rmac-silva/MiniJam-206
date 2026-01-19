@@ -1,0 +1,30 @@
+
+[Sounds]
+- UI Death SFX / Music - Losing sounds
+
+[Game Loop]
+- Final Game Stats (Floors, Damage Taken, Damage Dealt (Total), Damage Dealt (Max Instance) (!)
+
+- Shop rarity, rarer items cost more(!!!)
+[UI]
+Enemy name when fighting (!!!)
+Replace enemies with gravestone
+Death logic > Show game over > Restart (!!!!!)
+
+
+
+
+[Bugs]
+Some images of some enemies aren't centered/flipped correctly (goblin I think)
+Do action points refresh when combat ends?
+
+[Visual Assets]
+Discord
+
+
+
+
+
+
+
+

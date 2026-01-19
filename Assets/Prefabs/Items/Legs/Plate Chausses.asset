@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54770034b12723547845b0bd51749527, type: 3}
+  m_Name: Plate Chausses
+  m_EditorClassIdentifier: Assembly-CSharp::ItemBase
+  itemName: Plate Chausses
+  ItemIcon: {fileID: 8879232590824445011, guid: dc242119a90c9434e90b203bf070a17c, type: 3}
+  itemSlot: 2
+  itemRarity: 1
+  attributeModifications:
+  - attributeType: 5
+    modificationType: 0
+    value: 50
+  itemAbilities: []
+  LegendaryAbility:
+    abilityVisualName: 
+    abilityDescription: 
+    abilityCooldown: 0
+    turnUsed: -1
+    APCost: 0
+    abilityType: 0

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54770034b12723547845b0bd51749527, type: 3}
+  m_Name: Crimson Medallion
+  m_EditorClassIdentifier: Assembly-CSharp::ItemBase
+  itemName: Crimson Medallion
+  ItemIcon: {fileID: -1581072490459123810, guid: e2931339617edd94c8ee26d78bae6ad9, type: 3}
+  itemSlot: 4
+  itemRarity: 3
+  attributeModifications: []
+  itemAbilities: []
+  LegendaryAbility:
+    abilityVisualName: God's Protection
+    abilityDescription: Heal 50% HP upon descent
+    abilityCooldown: 0
+    turnUsed: -1
+    APCost: 0
+    abilityType: 15
